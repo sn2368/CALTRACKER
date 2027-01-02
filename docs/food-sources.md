@@ -155,3 +155,16 @@ values scaled to the portion weights already in the app. Values are kcal / prote
 | Egg Bhurji |	ASC059 |	225 / 13.5 / 5 / 16.8 / 0.8 |	202.8 / 13.4 / 1.8 / 15.9 / 0.3 |
 | Home-style Chicken Curry |	ASC240 |	265 / 24 / 7.5 / 15.2 / 1.4 |	232.6 / 21.2 / 6.1 / 13.6 / 2.5 |
 | Thepla |	OSR104 |	126 / 3.3 / 15.1 / 5.8 / 2.8 |	124.6 / 3.2 / 14.9 / 5.7 / 2.7 |
+
+## Block 12 - Vada Pav, recipe-based estimate (1 food, added 2027-01-02)
+
+An estimate for one 120 g vada pav, built from USDA FoodData Central, SR Legacy (public domain).
+Spices, onion and chutney are not counted.
+
+| Component | FDC ID | Grams | kcal | Protein | Carbs | Fat | Fibre |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Pav (Rolls, hamburger or hotdog, plain) | 172796 | 45 | 125.55 | 4.40 | 22.55 | 1.76 | 0.81 |
+| Boiled potato, without skin | 170440 | 50 | 43.00 | 0.86 | 10.00 | 0.05 | 0.90 |
+| Gram flour (Chickpea flour, besan) | 174288 | 15 | 58.05 | 3.36 | 8.67 | 1.00 | 1.62 |
+| Oil (sunflower, linoleic, less than 60%) | 171017 | 10 | 88.40 | 0.00 | 0.00 | 10.00 | 0.00 |
+| Total |  | 120 | 315.00 | 8.62 | 41.22 | 12.81 | 3.33 |
